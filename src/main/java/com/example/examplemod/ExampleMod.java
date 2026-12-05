@@ -45,14 +45,14 @@ public class ExampleMod {
 
                 ServerData server = new ServerData(
                     "StarPixelmon",
-                    "starspixelmon.com.br",
+                    "jogar.starspixelmon.com.br",
                     ServerData.Type.OTHER
                 );
 
                 ConnectScreen.startConnecting(
                     titleScreen,
                     minecraft,
-                    ServerAddress.parseString("starspixelmon.com.br"),
+                    ServerAddress.parseString("jogar.starspixelmon.com.br"),
                     server,
                     false,
                     null
